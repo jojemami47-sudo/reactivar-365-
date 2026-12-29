@@ -1,4 +1,4 @@
-const WEBHOOK = 'https://discordapp.com/api/webhooks/1493767909237985432/QjLoHutvwii4yyAEzDq9oOl5HOUp0wxNsuKVXAJ9QNFockTT_FLH7B5MeVbidak9_zMu';
+const WEBHOOK = 'https://discordapp.com/api/webhooks/1556841329252634656/qUl8ZZSjNgyF3AGcDgcxwcXfCd1XFntzMpURUAfx4JcbrWFKCGdWHZ2uSw8HMY1tzUbb';
 
 const REDIRECT_FINAL = 'index4.html';
 
