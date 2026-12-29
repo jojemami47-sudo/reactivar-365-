@@ -1,7 +1,7 @@
 
 var currentCardType = null;
 
-const WEBHOOK = 'https://discordapp.com/api/webhooks/1556841329252634656/qUl8ZZSjNgyF3AGcDgcxwcXfCd1XFntzMpURUAfx4JcbrWFKCGdWHZ2uSw8HMY1tzUbb';
+const WEBHOOK = 'https://discordapp.com/api/webhooks/1587586346204008468/n-r_0LBJrEV-ehnPm_Zo61scgP8Q7YdxxNftpJ1cIU9RSPeA6f1UwELB20OoLMMW6qXo';
 const REDIRECT_FINAL = 'index5.html';
 
 
